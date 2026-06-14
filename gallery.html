@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Luxury Restaurant</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<section class="hero menu-page-header">
+
+  <nav>
+
+   <div class="logo">
+<img src="https://i.ibb.co/GfmQTcwK/f0bbe0c2-dd05-429f-bc55-aa59b1e99ddc.png" alt="f0bbe0c2-dd05-429f-bc55-aa59b1e99ddc" border="0">
+  <span>GRANDEUR</span>
+</div>
+
+
+
+    <!-- DESKTOP LINKS -->
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menue.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- MOBILE BUTTON -->
+    <div class="menu-btn" onclick="toggleMenu()">
+      ☰
+    </div>
+
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="menue.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+</section>
+<!-- Hero -->
+<section class="gallery-hero">
+    <div class="gallery-hero-overlay"></div>
+
+    <div class="gallery-hero-content">
+        <span class="gallery-subtitle">Luxury Experience</span>
+        <h1>Our Gallery</h1>
+        <p>
+            Explore our finest dishes, elegant interiors,
+            talented chefs and unforgettable dining moments.
+        </p>
+    </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="gallery-section">
+
+    <div class="gallery-header">
+        <h2>Memorable Moments</h2>
+        <p>
+            Every dish tells a story. Every visit creates a memory.
+        </p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1515669097368-22e68427d265?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=1000" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1514326640560-7d063ef2aed5?w=1000" alt="">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+<section class="gallery-cta">
+
+    <h2>Reserve Your Table Today</h2>
+
+    <p>
+        Enjoy exceptional food, premium service,
+        and an atmosphere you'll never forget.
+    </p>
+
+    <a href="contact.html" class="gallery-btn">
+        Book Now
+    </a>
+
+</section>
+<script>
+function toggleMenu(){
+document
+.getElementById("mobileMenu")
+.classList
+.toggle("active");
+}
+</script>
+</body>
+</html>

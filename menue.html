@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Restaurant</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<section class="hero menu-page-header">
+
+  <nav>
+
+   <div class="logo">
+<img src="https://i.ibb.co/GfmQTcwK/f0bbe0c2-dd05-429f-bc55-aa59b1e99ddc.png" alt="f0bbe0c2-dd05-429f-bc55-aa59b1e99ddc" border="0">
+  <span>GRANDEUR</span>
+</div>
+
+
+
+    <!-- DESKTOP LINKS -->
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menue.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- MOBILE BUTTON -->
+    <div class="menu-btn" onclick="toggleMenu()">
+      ☰
+    </div>
+
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="menue.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+</section>
+<section class="hero2">
+    <h1 class="ll">Luxury Dining</h1>
+    <p class="lll">Experience world-class flavors, handcrafted drinks, and unforgettable dining moments.</p>
+</section>
+
+
+<div class="categories">
+    <button onclick="filterMenu('all')">🍽 All</button>
+    <button onclick="filterMenu('signature')">🍽 Signature</button>
+    <button onclick="filterMenu('steaks')">🥩 Steaks</button>
+    <button onclick="filterMenu('pasta')">🍝 Pasta</button>
+    <button onclick="filterMenu('drinks')">🍹 Drinks</button>
+    <button onclick="filterMenu('desserts')">🍰 Desserts</button>
+</div>
+
+<section class="menu-grid">
+
+
+
+
+<div class="carde" data-category="steaks">
+ <div class="card">
+        <span class="badge">Chef Choice</span>
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1200" alt="">
+        <div class="content">
+            <h3>Truffle Steak</h3>
+            <p>Premium grilled steak finished with black truffle butter.</p>
+            <div class="bottom">
+                <span class="price">$38</span>
+                <button class="order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+<div class="carde" data-category="pasta">
+   <div class="card">
+        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=1200" alt="">
+        <div class="content">
+            <h3>Creamy Pasta</h3>
+            <p>Fresh pasta tossed in a rich parmesan cream sauce.</p>
+            <div class="bottom">
+                <span class="price">$22</span>
+                <button class="order-btn">Order</button>
+            </div>
+        </div>
+    </div> 
+</div>
+
+
+
+
+
+
+<div class="carde" data-category="drinks">
+ <div class="card">
+        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=1200" alt="">
+        <div class="content">
+            <h3>Signature Cocktail</h3>
+            <p>Fresh fruits, premium spirits, and luxury presentation.</p>
+            <div class="bottom">
+                <span class="price">$14</span>
+                <button class="order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="carde" data-category="signature">
+  <div class="card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200" alt="">
+        <div class="content">
+            <h3>Italian Pizza</h3>
+            <p>Wood-fired pizza topped with imported mozzarella.</p>
+            <div class="bottom">
+                <span class="price">$19</span>
+                <button class="order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<div class="carde" data-category="desserts">
+ <div class="card">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200" alt="">
+        <div class="content">
+            <h3>Gourmet Burger</h3>
+            <p>Juicy beef patty, cheddar cheese, and special sauce.</p>
+            <div class="bottom">
+                <span class="price">$18</span>
+                <button class="order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Luxury Dining • Crafted With Excellence
+</footer>
+</section>
+<script>
+function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+}
+
+function filterMenu(category) {
+
+    const cards = document.querySelectorAll(".menu-grid .carde");
+
+    cards.forEach(card => {
+
+        if (
+            category === "all" ||
+            card.dataset.category === category
+        ) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+}
+</script>
+</body>
+
+
+
+
+
+</html>
+
